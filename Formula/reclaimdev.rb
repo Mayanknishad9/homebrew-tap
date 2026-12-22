@@ -1,43 +1,43 @@
 class Reclaimdev < Formula
   desc "Find and reclaim disk space used by WSL and Docker disks, package caches and node_modules"
   homepage "https://github.com/Mayanknishad9/reclaimdev"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Mayanknishad9/reclaimdev/releases/download/v0.1.0/reclaimdev_v0.1.0_darwin_arm64"
-      sha256 "584e9ebf675cb83fee61a8fb9e29454e3dde4ebf605f1a379b37f96d29c638a9"
+      url "https://github.com/Mayanknishad9/reclaimdev/releases/download/v0.1.1/reclaimdev_v0.1.1_darwin_arm64"
+      sha256 "55987c69d9fedbd01bf6d703838fa6cb474a7aae9f9b990759e1bf1f9b1dccb0"
 
       def install
-        bin.install "reclaimdev_v0.1.0_darwin_arm64" => "reclaimdev"
+        bin.install "reclaimdev_v0.1.1_darwin_arm64" => "reclaimdev"
       end
     end
     on_intel do
-      url "https://github.com/Mayanknishad9/reclaimdev/releases/download/v0.1.0/reclaimdev_v0.1.0_darwin_amd64"
-      sha256 "28c0b65942b31313650bed8cd3c31d3dc283499d3682d47e50864eace616c729"
+      url "https://github.com/Mayanknishad9/reclaimdev/releases/download/v0.1.1/reclaimdev_v0.1.1_darwin_amd64"
+      sha256 "a53bbfb9310c1748e1bb5c88abe877a8cf9aae035373078b413d6be74c0e4546"
 
       def install
-        bin.install "reclaimdev_v0.1.0_darwin_amd64" => "reclaimdev"
+        bin.install "reclaimdev_v0.1.1_darwin_amd64" => "reclaimdev"
       end
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Mayanknishad9/reclaimdev/releases/download/v0.1.0/reclaimdev_v0.1.0_linux_arm64"
-      sha256 "ef99ea6d66ea00e3eddaba350ee5a2189d5f7211a1709a2246b9e98337e75e5b"
+      url "https://github.com/Mayanknishad9/reclaimdev/releases/download/v0.1.1/reclaimdev_v0.1.1_linux_arm64"
+      sha256 "81d1cf5f8ca5a8964c831d58be6cebf420f77584bd2f3307026e57885f26fa92"
 
       def install
-        bin.install "reclaimdev_v0.1.0_linux_arm64" => "reclaimdev"
+        bin.install "reclaimdev_v0.1.1_linux_arm64" => "reclaimdev"
       end
     end
     on_intel do
-      url "https://github.com/Mayanknishad9/reclaimdev/releases/download/v0.1.0/reclaimdev_v0.1.0_linux_amd64"
-      sha256 "f43f8c047e23fdc61351a95e56c56c21539ee1979be3aeef8f9daa7fda3bb0de"
+      url "https://github.com/Mayanknishad9/reclaimdev/releases/download/v0.1.1/reclaimdev_v0.1.1_linux_amd64"
+      sha256 "41ec8cd2176a56b481234a4e3f254399b2fd8f50922a465d43d761f26c59a186"
 
       def install
-        bin.install "reclaimdev_v0.1.0_linux_amd64" => "reclaimdev"
+        bin.install "reclaimdev_v0.1.1_linux_amd64" => "reclaimdev"
       end
     end
   end
