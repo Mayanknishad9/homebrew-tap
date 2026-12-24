@@ -1,21 +1,21 @@
 class Agentleak < Formula
   desc "Find the API keys and passwords AI coding agents saved in their session logs, and redact them"
   homepage "https://github.com/Mayanknishad9/agentleak"
-  version "0.5.0"
+  version "0.6.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Mayanknishad9/agentleak/releases/download/v0.5.0/agentleak_darwin_arm64"
-      sha256 "bc3044dc98c09ba44806a52a3da6484592f8c0b2255c707173e57f8da9963991"
+      url "https://github.com/Mayanknishad9/agentleak/releases/download/v0.6.0/agentleak_darwin_arm64"
+      sha256 "a38d2b2cc50451d48bc3ba9bae2b462eae904b14491dc89b7d0af058b2566f37"
 
       def install
         bin.install "agentleak_darwin_arm64" => "agentleak"
       end
     end
     on_intel do
-      url "https://github.com/Mayanknishad9/agentleak/releases/download/v0.5.0/agentleak_darwin_amd64"
-      sha256 "fc4150767b3b542505efffc37bfd989f619c67cb396001f2b3b9181d73ffaddb"
+      url "https://github.com/Mayanknishad9/agentleak/releases/download/v0.6.0/agentleak_darwin_amd64"
+      sha256 "21d308ba179e84d475a72577283257ab0889e4568a8e1604941171f9838fdc47"
 
       def install
         bin.install "agentleak_darwin_amd64" => "agentleak"
@@ -25,16 +25,16 @@ class Agentleak < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/Mayanknishad9/agentleak/releases/download/v0.5.0/agentleak_linux_arm64"
-      sha256 "70a0cfef72f189aaeaf20435e589d512afb1f8eb86082fb42a8100aedbce8927"
+      url "https://github.com/Mayanknishad9/agentleak/releases/download/v0.6.0/agentleak_linux_arm64"
+      sha256 "796cfac25db0614cdae764282abc721f4db676f0153f19c1a8b254058c16a554"
 
       def install
         bin.install "agentleak_linux_arm64" => "agentleak"
       end
     end
     on_intel do
-      url "https://github.com/Mayanknishad9/agentleak/releases/download/v0.5.0/agentleak_linux_amd64"
-      sha256 "dca53052b47dc648ac0b4c27dcbc78295c81e878ec4be3d7754cfd266a09b9c0"
+      url "https://github.com/Mayanknishad9/agentleak/releases/download/v0.6.0/agentleak_linux_amd64"
+      sha256 "6c217a73535d08f07cbddd2f8cd56b3a80d863895dbbc8dfdf467edbf4d20e33"
 
       def install
         bin.install "agentleak_linux_amd64" => "agentleak"
